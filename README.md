@@ -168,16 +168,12 @@ self.accent_orange = "#e67e22"     # Помаранчевий акцент
 
 ## 👨‍💻 Автор
 
-**Your Name**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+- GitHub: [@SatOks](https://github.com/SatOks)
 
 ## 🙏 Подяки
 
 - [OpenRouter](https://openrouter.ai/) за надання доступу до LLM моделей
-- [Python Tkinter](https://docs.python.org/3/library/tkinter.html) за GUI фреймворк
-- Всім контриб'юторам проекту
 
 ---
 
